@@ -1,4 +1,4 @@
-"# WEB-DEV-3-CAPSTONE-BUDGET-BITE-AI-" 
+
 # BudgetBite AI
 
 A budget-friendly meal planner with a grocery list, spend tracker and admin dashboard.
